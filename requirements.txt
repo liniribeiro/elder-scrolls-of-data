@@ -1,0 +1,7 @@
+pyspark[sql, ml, mllib]==4.0.0
+pandas==2.3.2
+matplotlib==3.10.6
+numpy
+polars
+seaborn
+scikit-learn
